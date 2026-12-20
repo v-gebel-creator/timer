@@ -1,5 +1,5 @@
 {
- "updated": "20.12. 17:45",
+ "updated": "20.12. 18:55",
  "units": [
   {
    "id": "2026-12-19-koppel",
@@ -10,8 +10,8 @@
   {
    "id": "2026-12-21-k1l",
    "date": "2026-12-21",
-   "name": "21.12. Mo · LAUF locker 50' + 6 Steigerungen",
-   "src": "10 | Einlaufen | Puls 130–145 | easy\n27 | Locker | Puls 140–148 | ga1\n0:20 | Steigerung 1/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 1/6 | Puls unter 140 | rec\n0:20 | Steigerung 2/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 2/6 | Puls unter 140 | rec\n0:20 | Steigerung 3/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 3/6 | Puls unter 140 | rec\n0:20 | Steigerung 4/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 4/6 | Puls unter 140 | rec\n0:20 | Steigerung 5/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 5/6 | Puls unter 140 | rec\n0:20 | Steigerung 6/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 6/6 | Puls unter 140 | rec\n1 | Locker | Puls 140–148 | ga1\n5 | Auslaufen | Puls 130–140 | easy"
+   "name": "21.12. Mo · LAUF locker 60' + 6 Steigerungen",
+   "src": "10 | Einlaufen | Puls 130–145 | easy\n37 | Locker | Puls 140–148 | ga1\n0:20 | Steigerung 1/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 1/6 | Puls unter 140 | rec\n0:20 | Steigerung 2/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 2/6 | Puls unter 140 | rec\n0:20 | Steigerung 3/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 3/6 | Puls unter 140 | rec\n0:20 | Steigerung 4/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 4/6 | Puls unter 140 | rec\n0:20 | Steigerung 5/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 5/6 | Puls unter 140 | rec\n0:20 | Steigerung 6/6 | bis ~4:30/km, Puls egal | sweet\n0:60 | Traben 6/6 | Puls unter 140 | rec\n1 | Locker | Puls 140–148 | ga1\n5 | Auslaufen | Puls 130–140 | easy"
   },
   {
    "id": "2026-12-22-k2r",
@@ -22,8 +22,8 @@
   {
    "id": "2026-12-23-k3l",
    "date": "2026-12-23",
-   "name": "23.12. Mi · LAUF locker 50'",
-   "src": "10 | Einlaufen | Puls 130–145 | easy\n35 | Locker | Puls 140–148 | ga1\n5 | Auslaufen | Puls 130–140 | easy"
+   "name": "23.12. Mi · LAUF locker 60'",
+   "src": "10 | Einlaufen | Puls 130–145 | easy\n45 | Locker | Puls 140–148 | ga1\n5 | Auslaufen | Puls 130–140 | easy"
   },
   {
    "id": "2026-12-23-k3r",
@@ -58,8 +58,8 @@
   {
    "id": "2026-12-27-k7l",
    "date": "2026-12-27",
-   "name": "27.12. So · LAUF lang 75'",
-   "src": "10 | Einlaufen | Puls 130–145 | easy\n60 | Locker | Puls 140–148 | ga1\n5 | Auslaufen | Puls 130–140 | easy"
+   "name": "27.12. So · LAUF lang 90'",
+   "src": "10 | Einlaufen | Puls 130–145 | easy\n50 | Locker | Puls 140–148 | ga1\n25 | Locker | Puls 140–152, Gel zur Hälfte | ga1\n5 | Auslaufen | Puls 130–140 | easy"
   },
   {
    "id": "2026-12-27-k7r",
