@@ -1,5 +1,5 @@
 {
- "updated": "22.10. 20:35",
+ "updated": "21.12. 17:25",
  "units": [
   {
    "id": "2026-10-05-Ride-27970c",
@@ -32,16 +32,16 @@
    "src": "1:00 | Katze-Kuh | langsam, 6–8×, Rücken nur mobilisieren | easy\n0:15 | Wechsel | auf die linke Seite legen, Rücken an die Wand | rec\n0:45 | Beinheben seitlich RECHTS | Ferse führt, Fußspitze leicht nach unten, 2 s oben halten | sweet\n0:45 | Beinheben seitlich links | Ferse führt, 2 s oben halten | ga1\n0:45 | Beinheben seitlich RECHTS | Extrasatz – gleiche Wdh-Zahl wie Satz 1 | sweet\n0:20 | Pause | Miniband an die Knie (wenn vorhanden) | rec\n0:45 | Clamshell RECHTS | Füße zusammen, Becken nicht nach hinten kippen, 2 s oben | sweet\n0:45 | Clamshell links | Füße zusammen, 2 s oben | ga1\n0:45 | Clamshell RECHTS | Extrasatz | sweet\n0:20 | Pause | auf den Rücken legen | rec\n0:45 | Glute Bridge einbeinig RECHTS | Becken bleibt waagerecht, oben 2 s drücken | sweet\n0:45 | Glute Bridge einbeinig links | Becken waagerecht | ga1\n0:45 | Glute Bridge einbeinig RECHTS | Extrasatz | sweet\n0:20 | Pause | aufstehen, Hand an die Wand | rec\n0:45 | RDL einbeinig RECHTS | 3 s runter, Knie über 2. Zeh, Hüfte bleibt gerade | sweet\n0:45 | RDL einbeinig links | 3 s runter | ga1\n0:45 | RDL einbeinig RECHTS | Extrasatz – nur so tief wie sauber | sweet\n0:20 | Pause | auf den Rücken legen – McGill Big 3 | rec\n1:20 | McGill Curl-up | ein Bein angestellt, Hände unter LWS, 6× 10 s halten | ga1\n0:15 | Wechsel | auf die rechte Seite, Unterarm | rec\n1:00 | Seitstütz RECHTS | 5× 10 s halten, kurz ablegen | sweet\n1:00 | Seitstütz links | 5× 10 s halten | ga1\n0:15 | Wechsel | Vierfüßlerstand | rec\n1:20 | Bird Dog | abwechselnd, je 10 s halten, Faust machen, Hüfte ruhig | ga1\n0:20 | Pause | Runde 2 kürzer | rec\n0:50 | McGill Curl-up | 4× 10 s, anderes Bein angestellt | ga1\n0:40 | Seitstütz RECHTS | 3× 10 s | sweet\n0:40 | Seitstütz links | 3× 10 s | ga1\n0:50 | Bird Dog | abwechselnd, 4 pro Seite × 10 s | ga1"
   },
   {
-   "id": "2026-10-10-Run-a89a08",
-   "date": "2026-10-10",
-   "name": "10.10. Sa · LAUF locker 40 + Steigerungen (HKG Laufband 1 %)",
-   "src": "30 | Grundlage | HF 140–148 | ga1\n0:20 | Steigerung 1/6 | 4:10–4:30 /km | hard\n1 | Traben 1/6 | HF 100–145 | rec\n0:20 | Steigerung 2/6 | 4:10–4:30 /km | hard\n1 | Traben 2/6 | HF 100–145 | rec\n0:20 | Steigerung 3/6 | 4:10–4:30 /km | hard\n1 | Traben 3/6 | HF 100–145 | rec\n0:20 | Steigerung 4/6 | 4:10–4:30 /km | hard\n1 | Traben 4/6 | HF 100–145 | rec\n0:20 | Steigerung 5/6 | 4:10–4:30 /km | hard\n1 | Traben 5/6 | HF 100–145 | rec\n0:20 | Steigerung 6/6 | 4:10–4:30 /km | hard\n1 | Traben 6/6 | HF 100–145 | rec\n5 | Auslaufen | HF 120–145 | easy"
-  },
-  {
    "id": "2026-10-10-Ride-d9e755",
    "date": "2026-10-10",
    "name": "10.10. Sa · RAD BikeErg GA 60 nach Puls (HKG)",
    "src": "10 | Einfahren | HF 110–130 | easy\n45 | Grundlage | HF 134–140 | ga1\n5 | Ausfahren | HF 100–130 | easy"
+  },
+  {
+   "id": "2026-10-10-Run-a89a08",
+   "date": "2026-10-10",
+   "name": "10.10. Sa · LAUF locker 40 + Steigerungen (HKG Laufband 1 %)",
+   "src": "30 | Grundlage | HF 140–148 | ga1\n0:20 | Steigerung 1/6 | 4:10–4:30 /km | hard\n1 | Traben 1/6 | HF 100–145 | rec\n0:20 | Steigerung 2/6 | 4:10–4:30 /km | hard\n1 | Traben 2/6 | HF 100–145 | rec\n0:20 | Steigerung 3/6 | 4:10–4:30 /km | hard\n1 | Traben 3/6 | HF 100–145 | rec\n0:20 | Steigerung 4/6 | 4:10–4:30 /km | hard\n1 | Traben 4/6 | HF 100–145 | rec\n0:20 | Steigerung 5/6 | 4:10–4:30 /km | hard\n1 | Traben 5/6 | HF 100–145 | rec\n0:20 | Steigerung 6/6 | 4:10–4:30 /km | hard\n1 | Traben 6/6 | HF 100–145 | rec\n5 | Auslaufen | HF 120–145 | easy"
   },
   {
    "id": "2026-10-11-Ride-217ff2",
@@ -50,16 +50,16 @@
    "src": "10 | Einfahren | 140–175 W | easy\n135 | Grundlage | 175–200 W | ga1\n5 | Ausfahren | 100–150 W | easy"
   },
   {
-   "id": "2026-10-12-Run-966ba6",
-   "date": "2026-10-12",
-   "name": "12.10. Mo · LAUF 30-Minuten-Test",
-   "src": "15 | Einlaufen (dazu 3x20 s Steigerung) | HF 130–145 | easy\n5 | Locker | HF 120–145 | easy\n30 | 30' Zeitversuch gleichmaessig so schnell wie moeglich (flach, ohne Ampeln) | frei | hard\n10 | Auslaufen | HF 130–145 | easy"
-  },
-  {
    "id": "2026-10-12-Ride-320798",
    "date": "2026-10-12",
    "name": "12.10. Mo · RAD GA 90 locker (175-200 W)",
    "src": "10 | Einfahren | 140–175 W | easy\n75 | Grundlage | 175–200 W | ga1\n5 | Ausfahren | 100–150 W | easy"
+  },
+  {
+   "id": "2026-10-12-Run-966ba6",
+   "date": "2026-10-12",
+   "name": "12.10. Mo · LAUF 30-Minuten-Test",
+   "src": "15 | Einlaufen (dazu 3x20 s Steigerung) | HF 130–145 | easy\n5 | Locker | HF 120–145 | easy\n30 | 30' Zeitversuch gleichmaessig so schnell wie moeglich (flach, ohne Ampeln) | frei | hard\n10 | Auslaufen | HF 130–145 | easy"
   },
   {
    "id": "2026-10-12-WeightTraining-14160d",
@@ -104,16 +104,16 @@
    "src": "1:00 | Katze-Kuh | langsam, 6–8×, Rücken nur mobilisieren | easy\n0:15 | Wechsel | auf die linke Seite legen, Rücken an die Wand | rec\n0:45 | Beinheben seitlich RECHTS | Ferse führt, Fußspitze leicht nach unten, 2 s oben halten | sweet\n0:45 | Beinheben seitlich links | Ferse führt, 2 s oben halten | ga1\n0:45 | Beinheben seitlich RECHTS | Extrasatz – gleiche Wdh-Zahl wie Satz 1 | sweet\n0:20 | Pause | Miniband an die Knie (wenn vorhanden) | rec\n0:45 | Clamshell RECHTS | Füße zusammen, Becken nicht nach hinten kippen, 2 s oben | sweet\n0:45 | Clamshell links | Füße zusammen, 2 s oben | ga1\n0:45 | Clamshell RECHTS | Extrasatz | sweet\n0:20 | Pause | auf den Rücken legen | rec\n0:45 | Glute Bridge einbeinig RECHTS | Becken bleibt waagerecht, oben 2 s drücken | sweet\n0:45 | Glute Bridge einbeinig links | Becken waagerecht | ga1\n0:45 | Glute Bridge einbeinig RECHTS | Extrasatz | sweet\n0:20 | Pause | aufstehen, Hand an die Wand | rec\n0:45 | RDL einbeinig RECHTS | 3 s runter, Knie über 2. Zeh, Hüfte bleibt gerade | sweet\n0:45 | RDL einbeinig links | 3 s runter | ga1\n0:45 | RDL einbeinig RECHTS | Extrasatz – nur so tief wie sauber | sweet\n0:20 | Pause | auf den Rücken legen – McGill Big 3 | rec\n1:20 | McGill Curl-up | ein Bein angestellt, Hände unter LWS, 6× 10 s halten | ga1\n0:15 | Wechsel | auf die rechte Seite, Unterarm | rec\n1:00 | Seitstütz RECHTS | 5× 10 s halten, kurz ablegen | sweet\n1:00 | Seitstütz links | 5× 10 s halten | ga1\n0:15 | Wechsel | Vierfüßlerstand | rec\n1:20 | Bird Dog | abwechselnd, je 10 s halten, Faust machen, Hüfte ruhig | ga1\n0:20 | Pause | Runde 2 kürzer | rec\n0:50 | McGill Curl-up | 4× 10 s, anderes Bein angestellt | ga1\n0:40 | Seitstütz RECHTS | 3× 10 s | sweet\n0:40 | Seitstütz links | 3× 10 s | ga1\n0:50 | Bird Dog | abwechselnd, 4 pro Seite × 10 s | ga1"
   },
   {
-   "id": "2026-10-18-Run-2c87cc",
-   "date": "2026-10-18",
-   "name": "18.10. So · LAUF lang 85 (CVG)",
-   "src": "60 | Grundlage | HF 140–150 | ga1\n25 | Grundlage | HF 140–155 | ga1"
-  },
-  {
    "id": "2026-10-18-Ride-72dfcb",
    "date": "2026-10-18",
    "name": "18.10. So · RAD Hotelrad GA 70 nach Puls (CVG)",
    "src": "10 | Einfahren | HF 110–128 | easy\n55 | Locker | HF 128–135 | easy\n5 | Ausfahren | HF 100–125 | easy"
+  },
+  {
+   "id": "2026-10-18-Run-2c87cc",
+   "date": "2026-10-18",
+   "name": "18.10. So · LAUF lang 85 (CVG)",
+   "src": "60 | Grundlage | HF 140–150 | ga1\n25 | Grundlage | HF 140–155 | ga1"
   },
   {
    "id": "2026-10-19-WeightTraining-14160d",
@@ -122,16 +122,16 @@
    "src": "1:00 | Katze-Kuh | langsam, 6–8×, Rücken nur mobilisieren | easy\n0:15 | Wechsel | auf die linke Seite legen, Rücken an die Wand | rec\n0:45 | Beinheben seitlich RECHTS | Ferse führt, Fußspitze leicht nach unten, 2 s oben halten | sweet\n0:45 | Beinheben seitlich links | Ferse führt, 2 s oben halten | ga1\n0:45 | Beinheben seitlich RECHTS | Extrasatz – gleiche Wdh-Zahl wie Satz 1 | sweet\n0:20 | Pause | Miniband an die Knie (wenn vorhanden) | rec\n0:45 | Clamshell RECHTS | Füße zusammen, Becken nicht nach hinten kippen, 2 s oben | sweet\n0:45 | Clamshell links | Füße zusammen, 2 s oben | ga1\n0:45 | Clamshell RECHTS | Extrasatz | sweet\n0:20 | Pause | auf den Rücken legen | rec\n0:45 | Glute Bridge einbeinig RECHTS | Becken bleibt waagerecht, oben 2 s drücken | sweet\n0:45 | Glute Bridge einbeinig links | Becken waagerecht | ga1\n0:45 | Glute Bridge einbeinig RECHTS | Extrasatz | sweet\n0:20 | Pause | aufstehen, Hand an die Wand | rec\n0:45 | RDL einbeinig RECHTS | 3 s runter, Knie über 2. Zeh, Hüfte bleibt gerade | sweet\n0:45 | RDL einbeinig links | 3 s runter | ga1\n0:45 | RDL einbeinig RECHTS | Extrasatz – nur so tief wie sauber | sweet\n0:20 | Pause | auf den Rücken legen – McGill Big 3 | rec\n1:20 | McGill Curl-up | ein Bein angestellt, Hände unter LWS, 6× 10 s halten | ga1\n0:15 | Wechsel | auf die rechte Seite, Unterarm | rec\n1:00 | Seitstütz RECHTS | 5× 10 s halten, kurz ablegen | sweet\n1:00 | Seitstütz links | 5× 10 s halten | ga1\n0:15 | Wechsel | Vierfüßlerstand | rec\n1:20 | Bird Dog | abwechselnd, je 10 s halten, Faust machen, Hüfte ruhig | ga1\n0:20 | Pause | Runde 2 kürzer | rec\n0:50 | McGill Curl-up | 4× 10 s, anderes Bein angestellt | ga1\n0:40 | Seitstütz RECHTS | 3× 10 s | sweet\n0:40 | Seitstütz links | 3× 10 s | ga1\n0:50 | Bird Dog | abwechselnd, 4 pro Seite × 10 s | ga1"
   },
   {
-   "id": "2026-10-20-Run-e90dc1",
-   "date": "2026-10-20",
-   "name": "20.10. Di · LAUF locker 45 + Steigerungen (Di)",
-   "src": "35 | Grundlage | HF 140–148 | ga1\n0:20 | Steigerung 1/6 | 4:10–4:30 /km | hard\n1 | Traben 1/6 | HF 100–145 | rec\n0:20 | Steigerung 2/6 | 4:10–4:30 /km | hard\n1 | Traben 2/6 | HF 100–145 | rec\n0:20 | Steigerung 3/6 | 4:10–4:30 /km | hard\n1 | Traben 3/6 | HF 100–145 | rec\n0:20 | Steigerung 4/6 | 4:10–4:30 /km | hard\n1 | Traben 4/6 | HF 100–145 | rec\n0:20 | Steigerung 5/6 | 4:10–4:30 /km | hard\n1 | Traben 5/6 | HF 100–145 | rec\n0:20 | Steigerung 6/6 | 4:10–4:30 /km | hard\n1 | Traben 6/6 | HF 100–145 | rec\n5 | Auslaufen | HF 120–145 | easy"
-  },
-  {
    "id": "2026-10-20-Ride-1a6a26",
    "date": "2026-10-20",
    "name": "20.10. Di · RAD GA 60 (175-200 W) Di",
    "src": "10 | Einfahren | 140–175 W | easy\n45 | Grundlage | 175–200 W | ga1\n5 | Ausfahren | 100–150 W | easy"
+  },
+  {
+   "id": "2026-10-20-Run-e90dc1",
+   "date": "2026-10-20",
+   "name": "20.10. Di · LAUF locker 45 + Steigerungen (Di)",
+   "src": "35 | Grundlage | HF 140–148 | ga1\n0:20 | Steigerung 1/6 | 4:10–4:30 /km | hard\n1 | Traben 1/6 | HF 100–145 | rec\n0:20 | Steigerung 2/6 | 4:10–4:30 /km | hard\n1 | Traben 2/6 | HF 100–145 | rec\n0:20 | Steigerung 3/6 | 4:10–4:30 /km | hard\n1 | Traben 3/6 | HF 100–145 | rec\n0:20 | Steigerung 4/6 | 4:10–4:30 /km | hard\n1 | Traben 4/6 | HF 100–145 | rec\n0:20 | Steigerung 5/6 | 4:10–4:30 /km | hard\n1 | Traben 5/6 | HF 100–145 | rec\n0:20 | Steigerung 6/6 | 4:10–4:30 /km | hard\n1 | Traben 6/6 | HF 100–145 | rec\n5 | Auslaufen | HF 120–145 | easy"
   },
   {
    "id": "2026-10-20-WeightTraining-14160d",
@@ -176,16 +176,16 @@
    "src": "1:00 | Katze-Kuh | langsam, 6–8×, Rücken nur mobilisieren | easy\n0:15 | Wechsel | auf die linke Seite legen, Rücken an die Wand | rec\n0:45 | Beinheben seitlich RECHTS | Ferse führt, Fußspitze leicht nach unten, 2 s oben halten | sweet\n0:45 | Beinheben seitlich links | Ferse führt, 2 s oben halten | ga1\n0:45 | Beinheben seitlich RECHTS | Extrasatz – gleiche Wdh-Zahl wie Satz 1 | sweet\n0:20 | Pause | Miniband an die Knie (wenn vorhanden) | rec\n0:45 | Clamshell RECHTS | Füße zusammen, Becken nicht nach hinten kippen, 2 s oben | sweet\n0:45 | Clamshell links | Füße zusammen, 2 s oben | ga1\n0:45 | Clamshell RECHTS | Extrasatz | sweet\n0:20 | Pause | auf den Rücken legen | rec\n0:45 | Glute Bridge einbeinig RECHTS | Becken bleibt waagerecht, oben 2 s drücken | sweet\n0:45 | Glute Bridge einbeinig links | Becken waagerecht | ga1\n0:45 | Glute Bridge einbeinig RECHTS | Extrasatz | sweet\n0:20 | Pause | aufstehen, Hand an die Wand | rec\n0:45 | RDL einbeinig RECHTS | 3 s runter, Knie über 2. Zeh, Hüfte bleibt gerade | sweet\n0:45 | RDL einbeinig links | 3 s runter | ga1\n0:45 | RDL einbeinig RECHTS | Extrasatz – nur so tief wie sauber | sweet\n0:20 | Pause | auf den Rücken legen – McGill Big 3 | rec\n1:20 | McGill Curl-up | ein Bein angestellt, Hände unter LWS, 6× 10 s halten | ga1\n0:15 | Wechsel | auf die rechte Seite, Unterarm | rec\n1:00 | Seitstütz RECHTS | 5× 10 s halten, kurz ablegen | sweet\n1:00 | Seitstütz links | 5× 10 s halten | ga1\n0:15 | Wechsel | Vierfüßlerstand | rec\n1:20 | Bird Dog | abwechselnd, je 10 s halten, Faust machen, Hüfte ruhig | ga1\n0:20 | Pause | Runde 2 kürzer | rec\n0:50 | McGill Curl-up | 4× 10 s, anderes Bein angestellt | ga1\n0:40 | Seitstütz RECHTS | 3× 10 s | sweet\n0:40 | Seitstütz links | 3× 10 s | ga1\n0:50 | Bird Dog | abwechselnd, 4 pro Seite × 10 s | ga1"
   },
   {
-   "id": "2026-10-25-Run-949d50",
-   "date": "2026-10-25",
-   "name": "25.10. So · LAUF lang 90 (So, HF 140-150, ab 60 bis 155)",
-   "src": "60 | Grundlage | HF 140–150 | ga1\n30 | Grundlage | HF 140–155 | ga1"
-  },
-  {
    "id": "2026-10-25-Ride-d854e3",
    "date": "2026-10-25",
    "name": "25.10. So · RAD 90 mit 3x15 Z3 (So)",
    "src": "20 | Einrollen | 175–200 W | easy\n15 | Intervall 1/3 | 201–238 W | sweet\n5 | Grundlage 1/3 | 175–200 W | ga1\n15 | Intervall 2/3 | 201–238 W | sweet\n5 | Grundlage 2/3 | 175–200 W | ga1\n15 | Intervall 3/3 | 201–238 W | sweet\n5 | Grundlage 3/3 | 175–200 W | ga1\n10 | Grundlage | 175–200 W | ga1\n5 | Ausfahren | 100–150 W | easy"
+  },
+  {
+   "id": "2026-10-25-Run-949d50",
+   "date": "2026-10-25",
+   "name": "25.10. So · LAUF lang 90 (So, HF 140-150, ab 60 bis 155)",
+   "src": "60 | Grundlage | HF 140–150 | ga1\n30 | Grundlage | HF 140–155 | ga1"
   },
   {
    "id": "2026-10-26-Run-0e26f4",
