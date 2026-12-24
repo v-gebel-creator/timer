@@ -1,5 +1,5 @@
 {
- "updated": "24.12. 23:05",
+ "updated": "24.12. 23:30",
  "units": [
   {
    "id": "2026-12-24-k4l",
@@ -16,8 +16,14 @@
   {
    "id": "2026-12-26-k6r",
    "date": "2026-12-26",
-   "name": "26.12. Sa · RAD VO2max 5×4' (1/2)",
+   "name": "26.12. Sa · RAD VO2max 5×4' (1/2, abends drinnen)",
    "src": "10 | Einrollen | Puls unter 125 · 140-170 W | easy\n10 | GA | Puls 125–138 · 175-200 W | ga1\n1 | Aktivierung 1/2 | Puls egal · 300 W | sweet\n1 | Locker 1/2 | Puls unter 130 · 140-160 W | rec\n1 | Aktivierung 2/2 | Puls egal · 300 W | sweet\n2 | Locker 2/2 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 1/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 1/4 | ganz locker, Puls unter 130 · 140-160 W | rec\n4 | Intervall 2/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 2/4 | ganz locker, Puls unter 130 · 140-160 W | rec\n4 | Intervall 3/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 3/4 | ganz locker, Puls unter 130 · 140-160 W | rec\n4 | Intervall 4/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 4/4 | ganz locker, Puls unter 130 · 140-160 W | rec\n4 | Intervall 5/5 | Puls am Ende 168–178 · 300-320 W | hard\n10 | GA | Puls 125–135 · 175-190 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2026-12-26-k6o",
+   "date": "2026-12-26",
+   "name": "26.12. Sa · RAD draußen GA 2 h (früh, nur bei gutem Wetter)",
+   "src": "10 | Einrollen | Puls unter 125 · 140-170 W | easy\n100 | GA | Puls 125–138 · 175-200 W | ga1\n10 | Ausrollen | Puls unter 125 · 120-160 W | easy"
   },
   {
    "id": "2026-12-27-k7l",
@@ -30,6 +36,186 @@
    "date": "2026-12-27",
    "name": "27.12. So · RAD locker 60' (nachmittags)",
    "src": "5 | Einrollen | Puls unter 125 · 140-170 W | easy\n50 | Locker GA | Puls 120–132 · 165-185 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2026-12-29-l2l",
+   "date": "2026-12-29",
+   "name": "29.12. Di · LAUF locker 40'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n25 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2026-12-29-l2r",
+   "date": "2026-12-29",
+   "name": "29.12. Di · RAD Hotelrad GA 45' (optional)",
+   "src": "5 | Einrollen | Puls unter 120 · locker | easy\n35 | GA nach Puls | Puls 125-135 | ga1\n5 | Ausrollen | Puls unter 120 · locker | easy"
+  },
+  {
+   "id": "2026-12-31-l4l",
+   "date": "2026-12-31",
+   "name": "31.12. Do · LAUF Hügel-VO2 8×75 s",
+   "src": "15 | Einlaufen | Puls 130-145 | easy\n0:20 | Steigerung 1/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 1/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 2/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 2/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 3/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 3/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 4/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 4/4 | Puls unter 140 · ganz locker | rec\n3 | Erholung vor Hügel 1 | Puls unter 140 · ganz locker | rec\n1:15 | Hügel 1/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 1/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:15 | Hügel 2/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 2/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:15 | Hügel 3/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 3/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:15 | Hügel 4/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 4/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:15 | Hügel 5/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 5/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:15 | Hügel 6/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 6/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:15 | Hügel 7/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 7/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:15 | Hügel 8/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n10 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2026-12-31-l4r",
+   "date": "2026-12-31",
+   "name": "31.12. Do · RAD Hotelrad GA 45'",
+   "src": "5 | Einrollen | Puls unter 120 · locker | easy\n35 | GA nach Puls | Puls 125-135 | ga1\n5 | Ausrollen | Puls unter 120 · locker | easy"
+  },
+  {
+   "id": "2027-01-01-l5l",
+   "date": "2027-01-01",
+   "name": "01.01. Fr · LAUF lang 60'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n45 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-03-l7l",
+   "date": "2027-01-03",
+   "name": "03.01. So · LAUF Schwelle 2×10'",
+   "src": "15 | Einlaufen | Puls 130-145 | easy\n0:20 | Steigerung 1/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 1/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 2/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 2/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 3/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 3/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 4/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 4/4 | Puls unter 140 · ganz locker | rec\n3 | Erholung vor Intervall 1 | Puls unter 140 · ganz locker | rec\n2 | Intervall 1/2 Anfang | ruhig, Puls unter 165 · 4:45-4:50/km | sweet\n8 | Intervall 1/2 Rest | Ende 168–173, Deckel 176 · 4:40-4:48/km | hard\n3 | Pause 1/1 | traben, Puls Richtung 140–150 · locker traben | rec\n2 | Intervall 2/2 Anfang | ruhig, Puls unter 165 · 4:45-4:50/km | sweet\n8 | Intervall 2/2 Rest | Ende 168–173, Deckel 176 · 4:40-4:48/km | hard\n10 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-03-l7r",
+   "date": "2027-01-03",
+   "name": "03.01. So · RAD GA 60'",
+   "src": "5 | Einrollen | Puls unter 125 · 140-170 W | easy\n50 | GA | Puls 125–138 · 175-200 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-04-m1l",
+   "date": "2027-01-04",
+   "name": "04.01. Mo · LAUF locker 40'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n25 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-05-ftp",
+   "date": "2027-01-05",
+   "name": "05.01. Di · RAD FTP-Test 20' + GA 45'",
+   "src": "15 | Einrollen | Puls unter 125 · 140-170 W | easy\n1 | Aktivierung 1/3 | Puls egal · 250-270 W | sweet\n1 | Locker 1/3 | Puls unter 130 · 140 W | rec\n1 | Aktivierung 2/3 | Puls egal · 250-270 W | sweet\n1 | Locker 2/3 | Puls unter 130 · 140 W | rec\n1 | Aktivierung 3/3 | Puls egal · 250-270 W | sweet\n1 | Locker 3/3 | Puls unter 130 · 140 W | rec\n5 | Locker vor dem Test | Puls unter 130 · 140-160 W | rec\n5 | FTP-Test Teil 1/2 | ruhig anfahren, aufrecht · 270-275 W | hard\n15 | FTP-Test Teil 2/2 | halten, am Ende steigern · 270-290 W | hard\n10 | Locker nach dem Test | Puls unter 130 · 130-150 W | rec\n45 | GA | Puls 125–138 · 175-190 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-06-m3l",
+   "date": "2027-01-06",
+   "name": "06.01. Mi · LAUF locker 50'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n35 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-06-m3r",
+   "date": "2027-01-06",
+   "name": "06.01. Mi · RAD GA 90'",
+   "src": "5 | Einrollen | Puls unter 125 · 140-170 W | easy\n80 | GA | Puls 125–135 · 175-190 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-07-m4r",
+   "date": "2027-01-07",
+   "name": "07.01. Do · RAD VO2max 5×4' (2/2)",
+   "src": "10 | Einrollen | Puls unter 125 · 140-170 W | easy\n10 | GA | Puls 125–138 · 175-200 W | ga1\n1 | Aktivierung 1/2 | Puls egal · 300 W | sweet\n1 | Locker 1/2 | Puls unter 130 · 140-160 W | rec\n1 | Aktivierung 2/2 | Puls egal · 300 W | sweet\n2 | Locker 2/2 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 1/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 1/4 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 2/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 2/4 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 3/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 3/4 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 4/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 4/4 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 5/5 | Puls am Ende 168–178 · 300-320 W | hard\n10 | GA | Puls 125–135 · 175-190 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-08-m5l",
+   "date": "2027-01-08",
+   "name": "08.01. Fr · LAUF lang 75'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n60 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-08-m5r",
+   "date": "2027-01-08",
+   "name": "08.01. Fr · RAD locker 60'",
+   "src": "5 | Einrollen | Puls unter 125 · 140-170 W | easy\n50 | GA | Puls 120–132 · 165-185 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-12-n2l",
+   "date": "2027-01-12",
+   "name": "12.01. Di · LAUF locker 30' (optional)",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n15 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-14-n4l",
+   "date": "2027-01-14",
+   "name": "14.01. Do · LAUF locker 30' (optional)",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n15 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-17-n7l",
+   "date": "2027-01-17",
+   "name": "17.01. So · LAUF locker 60'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n45 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-17-n7r",
+   "date": "2027-01-17",
+   "name": "17.01. So · RAD GA 75'",
+   "src": "5 | Einrollen | Puls unter 125 · 140-170 W | easy\n65 | GA | Puls 125–138 · 175-200 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-18-o1r",
+   "date": "2027-01-18",
+   "name": "18.01. Mo · RAD VO2max 5×4'",
+   "src": "10 | Einrollen | Puls unter 125 · 140-170 W | easy\n10 | GA | Puls 125–138 · 175-200 W | ga1\n1 | Aktivierung 1/2 | Puls egal · 300 W | sweet\n1 | Locker 1/2 | Puls unter 130 · 140-160 W | rec\n1 | Aktivierung 2/2 | Puls egal · 300 W | sweet\n2 | Locker 2/2 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 1/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 1/4 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 2/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 2/4 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 3/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 3/4 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 4/5 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 4/4 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 5/5 | Puls am Ende 168–178 · 300-320 W | hard\n10 | GA | Puls 125–135 · 175-190 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-19-o2l",
+   "date": "2027-01-19",
+   "name": "19.01. Di · LAUF locker 65'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n50 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-20-o3r",
+   "date": "2027-01-20",
+   "name": "20.01. Mi · RAD VO2max 30/15 (3×10)",
+   "src": "10 | Einrollen | Puls unter 125 · 140-170 W | easy\n10 | GA | Puls 125–138 · 175-200 W | ga1\n1 | Aktivierung 1/2 | Puls egal · 300 W | sweet\n1 | Locker 1/2 | Puls unter 130 · 140-160 W | rec\n1 | Aktivierung 2/2 | Puls egal · 300 W | sweet\n2 | Locker 2/2 | Puls unter 130 · 140-160 W | rec\n0:30 | Satz 1/3 Intervall 1/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 1/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 2/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 2/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 3/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 3/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 4/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 4/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 5/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 5/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 6/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 6/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 7/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 7/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 8/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 8/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 9/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 9/10 | Puls egal · 140 W | rec\n0:30 | Satz 1/3 Intervall 10/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 1/3 Pause 10/10 | Puls egal · 140 W | rec\n3 | Satzpause 1/2 | Puls Richtung 130 · 140-160 W | rec\n0:30 | Satz 2/3 Intervall 1/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 1/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 2/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 2/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 3/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 3/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 4/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 4/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 5/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 5/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 6/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 6/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 7/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 7/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 8/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 8/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 9/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 9/10 | Puls egal · 140 W | rec\n0:30 | Satz 2/3 Intervall 10/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 2/3 Pause 10/10 | Puls egal · 140 W | rec\n3 | Satzpause 2/2 | Puls Richtung 130 · 140-160 W | rec\n0:30 | Satz 3/3 Intervall 1/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 1/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 2/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 2/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 3/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 3/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 4/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 4/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 5/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 5/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 6/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 6/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 7/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 7/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 8/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 8/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 9/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 9/10 | Puls egal · 140 W | rec\n0:30 | Satz 3/3 Intervall 10/10 | Puls bis 180 · 330-350 W | hard\n0:15 | Satz 3/3 Pause 10/10 | Puls egal · 140 W | rec\n10 | GA | Puls 125–135 · 175-190 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-21-o4l",
+   "date": "2027-01-21",
+   "name": "21.01. Do · LAUF lang 85'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n50 | Locker | Puls 140-148 | ga1\n20 | Locker | Gel zur Hälfte · Puls 140-152 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-21-o4r",
+   "date": "2027-01-21",
+   "name": "21.01. Do · RAD locker 60'",
+   "src": "5 | Einrollen | Puls unter 125 · 140-170 W | easy\n50 | GA | Puls 120–132 · 165-185 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-23-o6l",
+   "date": "2027-01-23",
+   "name": "23.01. Sa · LAUF locker 45'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n30 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-24-o7l",
+   "date": "2027-01-24",
+   "name": "24.01. So · LAUF Hügel-VO2 8×80 s",
+   "src": "15 | Einlaufen | Puls 130-145 | easy\n0:20 | Steigerung 1/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 1/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 2/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 2/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 3/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 3/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 4/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 4/4 | Puls unter 140 · ganz locker | rec\n3 | Erholung vor Hügel 1 | Puls unter 140 · ganz locker | rec\n1:20 | Hügel 1/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 1/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:20 | Hügel 2/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 2/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:20 | Hügel 3/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 3/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:20 | Hügel 4/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 4/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:20 | Hügel 5/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 5/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:20 | Hügel 6/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 6/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:20 | Hügel 7/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n2:00 | Pause 7/7 bergab traben | Puls Richtung 145 · locker bergab | rec\n1:20 | Hügel 8/8 bergauf | hart aber gleichmäßig, Ende 172–182 · bergauf hart | hard\n10 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-27-q3r",
+   "date": "2027-01-27",
+   "name": "27.01. Mi · RAD VO2max 6×4'",
+   "src": "10 | Einrollen | Puls unter 125 · 140-170 W | easy\n10 | GA | Puls 125–138 · 175-200 W | ga1\n1 | Aktivierung 1/2 | Puls egal · 300 W | sweet\n1 | Locker 1/2 | Puls unter 130 · 140-160 W | rec\n1 | Aktivierung 2/2 | Puls egal · 300 W | sweet\n2 | Locker 2/2 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 1/6 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 1/5 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 2/6 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 2/5 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 3/6 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 3/5 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 4/6 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 4/5 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 5/6 | Puls am Ende 168–178 · 300-320 W | hard\n3 | Pause 5/5 | Puls unter 130 · 140-160 W | rec\n4 | Intervall 6/6 | Puls am Ende 168–178 · 300-320 W | hard\n10 | GA | Puls 125–135 · 175-190 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-28-q4l",
+   "date": "2027-01-28",
+   "name": "28.01. Do · LAUF locker 55'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n40 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-29-q5l",
+   "date": "2027-01-29",
+   "name": "29.01. Fr · LAUF Schwelle 3×10'",
+   "src": "15 | Einlaufen | Puls 130-145 | easy\n0:20 | Steigerung 1/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 1/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 2/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 2/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 3/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 3/4 | Puls unter 140 · ganz locker | rec\n0:20 | Steigerung 4/4 | nicht sprinten · 4:20-4:40/km | sweet\n0:60 | Traben 4/4 | Puls unter 140 · ganz locker | rec\n3 | Erholung vor Intervall 1 | Puls unter 140 · ganz locker | rec\n2 | Intervall 1/3 Anfang | ruhig, Puls unter 165 · 4:45-4:50/km | sweet\n8 | Intervall 1/3 Rest | Ende 168–173, Deckel 176 · 4:40-4:48/km | hard\n2 | Pause 1/2 | traben, Puls Richtung 140–150 · locker traben | rec\n2 | Intervall 2/3 Anfang | ruhig, Puls unter 165 · 4:45-4:50/km | sweet\n8 | Intervall 2/3 Rest | Ende 168–173, Deckel 176 · 4:40-4:48/km | hard\n2 | Pause 2/2 | traben, Puls Richtung 140–150 · locker traben | rec\n2 | Intervall 3/3 Anfang | ruhig, Puls unter 165 · 4:45-4:50/km | sweet\n8 | Intervall 3/3 Rest | Ende 168–173, Deckel 176 · 4:40-4:48/km | hard\n10 | Auslaufen | Puls 130-145 | easy"
+  },
+  {
+   "id": "2027-01-30-q6r",
+   "date": "2027-01-30",
+   "name": "30.01. Sa · RAD GA 3 h",
+   "src": "5 | Einrollen | Puls unter 125 · 140-170 W | easy\n170 | GA | Puls 125–138 · 175-200 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-160 W | easy"
+  },
+  {
+   "id": "2027-01-31-q7l",
+   "date": "2027-01-31",
+   "name": "31.01. So · LAUF lang 90'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n50 | Locker | Puls 140-148 | ga1\n25 | Locker | Gel zur Hälfte · Puls 140-152 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
   }
  ]
 }
