@@ -1,5 +1,5 @@
 {
- "updated": "24.12. 23:30",
+ "updated": "25.12. 06:00",
  "units": [
   {
    "id": "2026-12-24-k4l",
@@ -64,8 +64,8 @@
   {
    "id": "2027-01-01-l5l",
    "date": "2027-01-01",
-   "name": "01.01. Fr · LAUF lang 60'",
-   "src": "10 | Einlaufen | Puls 130-145 | easy\n45 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+   "name": "01.01. Fr · LAUF locker 50'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n35 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
   },
   {
    "id": "2027-01-03-l7l",
@@ -82,8 +82,8 @@
   {
    "id": "2027-01-04-m1l",
    "date": "2027-01-04",
-   "name": "04.01. Mo · LAUF locker 40'",
-   "src": "10 | Einlaufen | Puls 130-145 | easy\n25 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
+   "name": "04.01. Mo · LAUF locker 35'",
+   "src": "10 | Einlaufen | Puls 130-145 | easy\n20 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
   },
   {
    "id": "2027-01-05-ftp",
