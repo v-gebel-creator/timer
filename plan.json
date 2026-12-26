@@ -1,5 +1,5 @@
 {
- "updated": "26.12. 16:47",
+ "updated": "26.12. 17:06",
  "units": [
   {
    "id": "2026-12-24-k4l",
@@ -16,26 +16,20 @@
   {
    "id": "2026-12-27-k7l",
    "date": "2026-12-27",
-   "name": "27.12. So · LAUF lang 80'",
-   "src": "10 | Einlaufen | Puls 130–145 | easy\n45 | Locker | Puls 140–148 | ga1\n20 | Locker | Puls 140–152, Gel zur Hälfte | ga1\n5 | Auslaufen | Puls 130–140 | easy"
+   "name": "27.12. So · LAUF locker 35' (abends, optional)",
+   "src": "5 | Einlaufen | Puls 125–138 | easy\n25 | Locker | Puls 135–145 | ga1\n5 | Auslaufen | Puls 125–138 | easy"
   },
   {
    "id": "2026-12-27-k7r",
    "date": "2026-12-27",
-   "name": "27.12. So · RAD draußen locker 90' (nur trocken)",
-   "src": "10 | Einrollen | Puls unter 125 · 140-160 W | easy\n70 | Locker GA | Puls 120–132, Deckel 135 · 145-165 W | ga1\n10 | Ausrollen | Puls unter 125 · 120-150 W | easy"
+   "name": "27.12. So · RAD draußen GA 3 h (82 km, 695 Hm)",
+   "src": "10 | Einrollen | Puls unter 125 · 140-165 W | easy\n160 | GA | Puls 130–142, Anstiege bis 230 W und Puls 155 · 165-185 W | ga1\n10 | Ausrollen | Puls unter 125 · 120-150 W | easy"
   },
   {
    "id": "2026-12-29-l2l",
    "date": "2026-12-29",
-   "name": "29.12. Di · LAUF locker 40'",
-   "src": "10 | Einlaufen | Puls 130-145 | easy\n25 | Locker | Puls 140-148 | ga1\n5 | Auslaufen | Puls 130-145 | easy"
-  },
-  {
-   "id": "2026-12-29-l2r",
-   "date": "2026-12-29",
-   "name": "29.12. Di · RAD Hotelrad GA 45' (optional)",
-   "src": "5 | Einrollen | Puls unter 120 · locker | easy\n35 | GA nach Puls | Puls 125-135 | ga1\n5 | Ausrollen | Puls unter 120 · locker | easy"
+   "name": "29.12. Di · LAUF lang 75' (SZX)",
+   "src": "10 | Einlaufen | Puls 130–140 | easy\n60 | Locker | Puls 140–148, Gel zur Hälfte | ga1\n5 | Auslaufen | Puls 130–140 | easy"
   },
   {
    "id": "2026-12-31-l4l",
