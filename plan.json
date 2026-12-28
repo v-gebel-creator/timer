@@ -1,5 +1,5 @@
 {
- "updated": "28.12. 14:55",
+ "updated": "28.12. 15:00",
  "units": [
   {
    "id": "2026-12-24-k4l",
@@ -114,6 +114,12 @@
    "date": "2027-01-08",
    "name": "08.01. Fr · RAD Rolle locker 60' (optional)",
    "src": "5 | Einrollen | Puls unter 125 · 140-165 W | easy\n50 | Locker GA | Puls 120–132 · 145-165 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-150 W | easy"
+  },
+  {
+   "id": "2027-01-09-m6r",
+   "date": "2027-01-09",
+   "name": "09.01. Sa · RAD GA 2 h",
+   "src": "5 | Einrollen | Puls unter 125 · 140-165 W | easy\n110 | GA | Puls 130–142 · 165-185 W | ga1\n5 | Ausrollen | Puls unter 125 · 120-150 W | easy"
   },
   {
    "id": "2027-01-12-n2l",
